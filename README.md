@@ -7,10 +7,12 @@
 [![GitHub](https://img.shields.io/badge/GitHub-jhonathancruz2007-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/jhonathancruz2007)
 
 ## Sobre Mim
-Sou desenvolvedor web e gosto de transformar ideias em projetos reais, do front-end ao back-end. Trabalho principalmente com **TypeScript, React e Next.js** e coloco meus projetos no ar com a Vercel. Estou sempre estudando para melhorar a performance, a organização do código e a experiência de quem usa o que eu construo. 🚀
+Sou desenvolvedor web e gosto de transformar ideias em projetos reais, do front-end ao back-end. Trabalho principalmente com **TypeScript, React e Next.js** e desenvolvo projetos sob medida para empresas e clientes. Estou sempre estudando para melhorar a performance, a organização do código e a experiência de quem usa o que eu construo. 🚀
 
 ## Projetos Destacados
 - [JK Fashion Kids](https://jkfashionkids.com.br) 🌐: Site de moda infantil feito com Next.js e TypeScript, com banco de dados integrado e componentes reutilizáveis.
+
+- **Radar**: Projeto desenvolvido sob demanda para a Radar.
 
 ## Habilidades
 - Desenvolvimento web full stack
