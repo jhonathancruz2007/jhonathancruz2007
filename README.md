@@ -1,6 +1,6 @@
 <div align="center">
 
-# Olá, eu sou o Jhonathan Cavalcante! 👋
+# Olá, eu sou o Jhoww! 👋
 
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/jhooww_07/)
 [![Discord](https://img.shields.io/badge/Discord-Jhowdin-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/PHjxymv6)
