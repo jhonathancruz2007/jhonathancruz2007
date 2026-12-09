@@ -10,7 +10,7 @@
 Sou desenvolvedor web e gosto de transformar ideias em projetos reais, do front-end ao back-end. Trabalho principalmente com **TypeScript, React e Next.js** e coloco meus projetos no ar com a Vercel. Estou sempre estudando para melhorar a performance, a organização do código e a experiência de quem usa o que eu construo. 🚀
 
 ## Projetos Destacados
-- [JK Fashion Kids](https://jkfashionkids.com.br) 🌐: Site de moda infantil feito com Next.js e TypeScript, com banco de dados integrado, componentes reutilizáveis e deploy na Vercel.
+- [JK Fashion Kids](https://jkfashionkids.com.br) 🌐: Site de moda infantil feito com Next.js e TypeScript, com banco de dados integrado e componentes reutilizáveis.
 
 ## Habilidades
 - Desenvolvimento web full stack
@@ -37,8 +37,26 @@ Sou desenvolvedor web e gosto de transformar ideias em projetos reais, do front-
 <img alt="Vercel" src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white">
 </div>
 
-<picture align="center">
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jhonathancruz2007/jhonathancruz2007/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jhonathancruz2007/jhonathancruz2007/output/github-contribution-grid-snake.svg">
-  <img align="center" alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/jhonathancruz2007/jhonathancruz2007/output/github-contribution-grid-snake.svg">
-</picture>
+<div align="center">
+
+### 💻 `jhonathan.ts`
+
+</div>
+
+```typescript
+const jhonathan = {
+  nome: "Jhonathan Cavalcante",
+  cargo: "Desenvolvedor Web Full Stack",
+  stack: {
+    frontend: ["HTML", "CSS", "TypeScript", "React", "Next.js"],
+    backend: ["Node.js", "Java", "PHP", "Prisma"],
+    ferramentas: ["Git", "GitHub", "Vercel"],
+  },
+  projetoAtual: "JK Fashion Kids 🛍️",
+  aprendendo: ["Performance", "Boas práticas", "Arquitetura de software"],
+  contato: { discord: "Jhowdin", instagram: "@jhooww_07" },
+  disponivelParaFreela: true,
+};
+
+export default jhonathan;
+```
