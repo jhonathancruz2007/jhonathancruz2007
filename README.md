@@ -28,6 +28,8 @@ Desenvolvo sites e sistemas sob medida para empresas, do front-end ao back-end. 
 
 <br>
 
-<div align="center">
-  <img src="./assets/dev-coding.svg" alt="Editor de código digitando o arquivo jhoww.ts" width="100%">
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jhonathancruz2007/jhonathancruz2007/output/snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jhonathancruz2007/jhonathancruz2007/output/snake.svg">
+  <img alt="Cobrinha comendo as contribuições e crescendo" src="https://raw.githubusercontent.com/jhonathancruz2007/jhonathancruz2007/output/snake.svg" width="100%">
+</picture>
