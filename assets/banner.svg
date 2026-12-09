@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="200" viewBox="0 0 860 200" role="img" aria-label="Jhoww, Desenvolvedor Web Full Stack">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1020"/><stop offset="1" stop-color="#1a1036"/></linearGradient>
+  <linearGradient id="txt" x1="0" y1="0" x2="1" y2="0" gradientUnits="objectBoundingBox">
+    <stop offset="0" stop-color="#4fc1ff"/><stop offset="0.5" stop-color="#c586c0"/><stop offset="1" stop-color="#f7a072"/>
+    <animateTransform attributeName="gradientTransform" type="translate" values="-0.4 0;0.4 0;-0.4 0" dur="8s" repeatCount="indefinite"/>
+  </linearGradient>
+  <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="40"/></filter>
+  <clipPath id="clip"><rect width="860" height="200" rx="16"/></clipPath>
+</defs>
+<style>
+.b1{animation:f1 12s ease-in-out infinite} .b2{animation:f2 14s ease-in-out infinite} .b3{animation:f3 10s ease-in-out infinite}
+@keyframes f1{50%{transform:translate(60px,20px)}} @keyframes f2{50%{transform:translate(-70px,-15px)}} @keyframes f3{50%{transform:translate(40px,-25px)}}
+.name{font:800 64px 'Segoe UI',Helvetica,Arial,sans-serif;letter-spacing:1px}
+.sub{font:600 20px 'Segoe UI',Helvetica,Arial,sans-serif;fill:#e6edf3}
+.tag{font:400 15px 'Segoe UI',Helvetica,Arial,sans-serif;fill:#9da7b3}
+.deco{font:700 22px Consolas,Menlo,'DejaVu Sans Mono',monospace;fill:#ffffff;opacity:.10}
+.fade{animation:fade 1.2s ease-out both} .fade2{animation:fade 1.2s .4s ease-out both} .fade3{animation:fade 1.2s .8s ease-out both}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<g clip-path="url(#clip)">
+  <rect width="860" height="200" fill="url(#bg)"/>
+  <g filter="url(#blur)" opacity=".55">
+    <circle class="b1" cx="140" cy="40" r="90" fill="#3178c6"/>
+    <circle class="b2" cx="720" cy="170" r="100" fill="#7c3aed"/>
+    <circle class="b3" cx="460" cy="-10" r="70" fill="#c586c0"/>
+  </g>
+  <text class="deco" x="40" y="170">&lt;/&gt;</text>
+  <text class="deco" x="770" y="52">{ }</text>
+  <text class="deco" x="700" y="186">=&gt;</text>
+  <text class="deco" x="70" y="58">//</text>
+</g>
+<g text-anchor="middle">
+  <text class="name fade" x="430.0" y="98" fill="url(#txt)">Jhoww</text>
+  <text class="sub fade2" x="430.0" y="134">Desenvolvedor Web Full Stack</text>
+  <text class="tag fade3" x="430.0" y="164">Transformando ideias em experiências digitais ✨</text>
+</g>
+<rect x=".5" y=".5" width="859" height="199" rx="16" fill="none" stroke="#ffffff" stroke-opacity=".08"/>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="120" viewBox="0 0 860 120" role="img" aria-label="Obrigado pela visita!">
+<defs>
+  <linearGradient id="w" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3178c6"/><stop offset=".5" stop-color="#7c3aed"/><stop offset="1" stop-color="#c586c0"/></linearGradient>
+</defs>
+<style>
+.wa{animation:wave 9s ease-in-out infinite} .wb{animation:wave 12s ease-in-out infinite reverse}
+@keyframes wave{50%{transform:translateX(-80px)}}
+.t{font:600 18px 'Segoe UI',Helvetica,Arial,sans-serif;fill:#ffffff}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<clipPath id="c"><rect width="860" height="120" rx="16"/></clipPath>
+<g clip-path="url(#c)">
+  <path class="wb" opacity=".45" fill="url(#w)" d="M0 40 C 140 10, 280 70, 430 40 S 720 10, 860 40 S 1000 70, 1000 40 V120 H0Z"/>
+  <path class="wa" fill="url(#w)" d="M0 55 C 160 25, 300 85, 450 55 S 740 25, 860 55 S 1000 85, 1000 55 V120 H0Z"/>
+</g>
+<text class="t" x="430.0" y="96" text-anchor="middle">Obrigado pela visita! Vamos construir algo incrível juntos 💜</text>
+</svg>

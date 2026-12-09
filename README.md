@@ -1,8 +1,8 @@
 <div align="center">
 
-# Olá, eu sou o Jhoww 👋
+<img src="./assets/banner.svg" alt="Jhoww — Desenvolvedor Web Full Stack" width="100%">
 
-**Desenvolvedor Web Full Stack** · TypeScript · React · Next.js
+<br>
 
 <img src="./assets/dev-coding.svg" alt="Editor de código digitando o arquivo jhoww.ts" width="100%">
 
@@ -10,9 +10,11 @@
 
 ## 👨‍💻 Sobre mim
 
-Sou desenvolvedor web full stack e crio sites e sistemas sob medida para empresas, do front-end ao back-end. Meu foco é entregar produtos rápidos, bem organizados e fáceis de usar, com código limpo e fácil de manter.
+Oi! Eu sou o **Jhoww**, desenvolvedor web full stack. Gosto de pegar uma ideia, entender de verdade o que o cliente precisa e transformar isso em um site ou sistema rápido, bonito e fácil de usar, cuidando de cada detalhe, do layout ao banco de dados.
 
-- 💼 Desenvolvo projetos para clientes, da ideia até o site no ar
+Para mim, cada projeto é uma chance de aprender algo novo e de entregar algo de que eu me orgulhe. 💜
+
+- 💼 Desenvolvo projetos sob medida para empresas, da ideia até o site no ar
 - ⚡ Trabalho principalmente com **TypeScript, React e Next.js**
 - 📈 Estudo constantemente performance, boas práticas e arquitetura de software
 
@@ -21,7 +23,7 @@ Sou desenvolvedor web full stack e crio sites e sistemas sob medida para empresa
 | Projeto | Descrição | Tecnologias |
 | --- | --- | --- |
 | [**JK Fashion Kids**](https://jkfashionkids.com.br) | Loja online de moda infantil, com banco de dados integrado e componentes reutilizáveis. | Next.js · TypeScript · Prisma |
-| [**Radar**](https://radarleia.com.br/) | Projeto desenvolvido sob demanda para o cliente Radar. | — |
+| [**Radar**](https://radarleia.com.br/) | Portal de notícias desenvolvido para o cliente Radar. | Next.js |
 
 ## 🛠️ Tecnologias
 
@@ -51,3 +53,9 @@ Tem um projeto em mente? Vamos conversar!
 
 [![Discord](https://img.shields.io/badge/Discord-Jhowdin-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/PHjxymv6)
 [![Instagram](https://img.shields.io/badge/Instagram-@jhooww__07-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/jhooww_07/)
+
+<br>
+
+<div align="center">
+  <img src="./assets/footer.svg" alt="Obrigado pela visita! Vamos construir algo incrível juntos" width="100%">
+</div>
