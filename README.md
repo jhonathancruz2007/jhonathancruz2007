@@ -29,7 +29,7 @@ Desenvolvo sites e sistemas sob medida para empresas, do front-end ao back-end. 
 <br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jhonathancruz2007/jhonathancruz2007/output/snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jhonathancruz2007/jhonathancruz2007/output/snake.svg">
-  <img alt="Cobrinha comendo as contribuições e crescendo" src="https://raw.githubusercontent.com/jhonathancruz2007/jhonathancruz2007/output/snake.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jhonathancruz2007/jhonathancruz2007/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jhonathancruz2007/jhonathancruz2007/output/github-contribution-grid-snake.svg">
+  <img alt="Animação da cobrinha comendo as contribuições" src="https://raw.githubusercontent.com/jhonathancruz2007/jhonathancruz2007/output/github-contribution-grid-snake.svg" width="100%">
 </picture>
