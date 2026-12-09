@@ -3,7 +3,7 @@
 # Olá, eu sou o Jhonathan Cavalcante! 👋
 
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/jhooww_07/)
-[![Discord](https://img.shields.io/badge/Discord-Jhowdin-5865F2?style=for-the-badge&logo=discord&logoColor=white)](#)
+[![Discord](https://img.shields.io/badge/Discord-Jhowdin-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/PHjxymv6)
 [![GitHub](https://img.shields.io/badge/GitHub-jhonathancruz2007-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/jhonathancruz2007)
 
 ## Sobre Mim
