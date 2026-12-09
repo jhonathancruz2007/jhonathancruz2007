@@ -46,11 +46,16 @@ def fetch(user):
     return grid
 
 
-def build_path(cols):
-    """Entra pela esquerda, faz zigue-zague coluna por coluna e sai pela direita."""
+def build_path(grid):
+    """Entra pela esquerda em linha reta, faz zigue-zague a partir das
+    primeiras contribuições e sai pela direita."""
+    cols = len(grid)
+    active = [c for c in range(cols) if any(grid[c])]
+    start = max(active[0] - 1, 0) if active else 0
     path = [(-k, 0) for k in range(MAX_LEN + 1, 0, -1)]
-    for c in range(cols):
-        rows = range(7) if c % 2 == 0 else range(6, -1, -1)
+    path += [(c, 0) for c in range(start)]
+    for c in range(start, cols):
+        rows = range(7) if (c - start) % 2 == 0 else range(6, -1, -1)
         path += [(c, r) for r in rows]
     last_row = path[-1][1]
     path += [(cols + k, last_row) for k in range(MAX_LEN + PAUSE)]
@@ -60,7 +65,7 @@ def build_path(cols):
 def render(grid, theme):
     t = THEMES[theme]
     cols = len(grid)
-    path = build_path(cols)
+    path = build_path(grid)
     n = len(path)
     total = n * STEP
     pct = lambda step: f"{step / n * 100:.3f}%"
