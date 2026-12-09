@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="514" viewBox="0 0 860 514" role="img" aria-label="Editor de código digitando jhonathan.ts">
+<style>
+.code,.ln{font-family:Consolas,'SF Mono',Menlo,'DejaVu Sans Mono','Courier New',monospace;font-size:14px}
+.ln{fill:#6e7681}
+.ui{font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:12px}
+.cur{fill:#aeafad;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+@keyframes m0{0%,3.166%{transform:translateX(0);animation-timing-function:steps(27,end)}7.441%,99.9%{transform:translateX(268.1px)}100%{transform:translateX(0)}}
+#g0{animation:m0 18.95s infinite}
+@keyframes c0{0%,3.161%{opacity:0}3.166%,8.074%{opacity:1}8.075%,100%{opacity:0}}
+#k0{animation:c0 18.95s infinite}
+@keyframes m2{0%,8.865%{transform:translateX(0);animation-timing-function:steps(19,end)}11.873%,99.9%{transform:translateX(200.5px)}100%{transform:translateX(0)}}
+#g2{animation:m2 18.95s infinite}
+@keyframes c2{0%,8.860%{opacity:0}8.865%,12.507%{opacity:1}12.508%,100%{opacity:0}}
+#k2{animation:c2 18.95s infinite}
+@keyframes m3{0%,12.507%{transform:translateX(0);animation-timing-function:steps(31,end)}17.414%,99.9%{transform:translateX(301.9px)}100%{transform:translateX(0)}}
+#g3{animation:m3 18.95s infinite}
+@keyframes c3{0%,12.501%{opacity:0}12.507%,18.047%{opacity:1}18.048%,100%{opacity:0}}
+#k3{animation:c3 18.95s infinite}
+@keyframes m4{0%,18.047%{transform:translateX(0);animation-timing-function:steps(40,end)}24.380%,99.9%{transform:translateX(378.0px)}100%{transform:translateX(0)}}
+#g4{animation:m4 18.95s infinite}
+@keyframes c4{0%,18.042%{opacity:0}18.047%,25.013%{opacity:1}25.014%,100%{opacity:0}}
+#k4{animation:c4 18.95s infinite}
+@keyframes m5{0%,25.013%{transform:translateX(0);animation-timing-function:steps(10,end)}26.596%,99.9%{transform:translateX(124.5px)}100%{transform:translateX(0)}}
+#g5{animation:m5 18.95s infinite}
+@keyframes c5{0%,25.008%{opacity:0}25.013%,27.230%{opacity:1}27.231%,100%{opacity:0}}
+#k5{animation:c5 18.95s infinite}
+@keyframes m6{0%,27.230%{transform:translateX(0);animation-timing-function:steps(49,end)}34.987%,99.9%{transform:translateX(454.0px)}100%{transform:translateX(0)}}
+#g6{animation:m6 18.95s infinite}
+@keyframes c6{0%,27.224%{opacity:0}27.230%,35.620%{opacity:1}35.621%,100%{opacity:0}}
+#k6{animation:c6 18.95s infinite}
+@keyframes m7{0%,35.620%{transform:translateX(0);animation-timing-function:steps(50,end)}43.536%,99.9%{transform:translateX(462.5px)}100%{transform:translateX(0)}}
+#g7{animation:m7 18.95s infinite}
+@keyframes c7{0%,35.615%{opacity:0}35.620%,44.169%{opacity:1}44.170%,100%{opacity:0}}
+#k7{animation:c7 18.95s infinite}
+@keyframes m8{0%,44.169%{transform:translateX(0);animation-timing-function:steps(4,end)}44.802%,99.9%{transform:translateX(73.8px)}100%{transform:translateX(0)}}
+#g8{animation:m8 18.95s infinite}
+@keyframes c8{0%,44.164%{opacity:0}44.169%,45.435%{opacity:1}45.436%,100%{opacity:0}}
+#k8{animation:c8 18.95s infinite}
+@keyframes m9{0%,45.435%{transform:translateX(0);animation-timing-function:steps(34,end)}50.818%,99.9%{transform:translateX(327.3px)}100%{transform:translateX(0)}}
+#g9{animation:m9 18.95s infinite}
+@keyframes c9{0%,45.430%{opacity:0}45.435%,51.451%{opacity:1}51.452%,100%{opacity:0}}
+#k9{animation:c9 18.95s infinite}
+@keyframes m10{0%,51.451%{transform:translateX(0);animation-timing-function:steps(17,end)}54.142%,99.9%{transform:translateX(183.6px)}100%{transform:translateX(0)}}
+#g10{animation:m10 18.95s infinite}
+@keyframes c10{0%,51.446%{opacity:0}51.451%,54.776%{opacity:1}54.777%,100%{opacity:0}}
+#k10{animation:c10 18.95s infinite}
+@keyframes m11{0%,54.776%{transform:translateX(0);animation-timing-function:steps(16,end)}57.309%,99.9%{transform:translateX(175.2px)}100%{transform:translateX(0)}}
+#g11{animation:m11 18.95s infinite}
+@keyframes c11{0%,54.770%{opacity:0}54.776%,57.942%{opacity:1}57.943%,100%{opacity:0}}
+#k11{animation:c11 18.95s infinite}
+@keyframes m12{0%,57.942%{transform:translateX(0);animation-timing-function:steps(2,end)}58.259%,99.9%{transform:translateX(56.9px)}100%{transform:translateX(0)}}
+#g12{animation:m12 18.95s infinite}
+@keyframes c12{0%,57.937%{opacity:0}57.942%,58.892%{opacity:1}58.893%,100%{opacity:0}}
+#k12{animation:c12 18.95s infinite}
+@keyframes m14{0%,59.683%{transform:translateX(0);animation-timing-function:steps(25,end)}63.641%,99.9%{transform:translateX(251.2px)}100%{transform:translateX(0)}}
+#g14{animation:m14 18.95s infinite}
+@keyframes c14{0%,59.678%{opacity:0}59.683%,64.274%{opacity:1}64.275%,100%{opacity:0}}
+#k14{animation:c14 18.95s infinite}
+@keyframes m15{0%,64.274%{transform:translateX(0);animation-timing-function:steps(25,end)}68.232%,99.9%{transform:translateX(251.2px)}100%{transform:translateX(0)}}
+#g15{animation:m15 18.95s infinite}
+@keyframes c15{0%,64.269%{opacity:0}64.274%,68.865%{opacity:1}68.866%,100%{opacity:0}}
+#k15{animation:c15 18.95s infinite}
+@keyframes m16{0%,73.087%{transform:translateX(0);animation-timing-function:steps(1,end)}73.140%,99.9%{transform:translateX(479.4px)}100%{transform:translateX(0)}}
+#g16{animation:m16 18.95s infinite}
+@keyframes c16{0%,73.082%{opacity:0}73.087%,99.500%{opacity:1}99.501%,100%{opacity:0}}
+#k16{animation:c16 18.95s infinite}
+@media (prefers-reduced-motion:reduce){[id^=g]{display:none}}
+</style>
+<rect width="860" height="514" rx="10" fill="#1e1e1e"/>
+<path d="M10 0H850A10 10 0 0 1 860 10V34H0V10A10 10 0 0 1 10 0Z" fill="#2d2d2d"/>
+<circle cx="20" cy="17" r="6" fill="#ff5f57"/><circle cx="40" cy="17" r="6" fill="#febc2e"/><circle cx="60" cy="17" r="6" fill="#28c840"/>
+<rect x="84" y="6" width="130" height="28" rx="4" fill="#1e1e1e"/>
+<text class="ui" x="100" y="24" fill="#3178c6" font-weight="bold">TS</text><text class="ui" x="122" y="24" fill="#e6e6e6">jhonathan.ts</text>
+<text class="ui" x="430.0" y="22" fill="#8b8b8b" text-anchor="middle">jhonathancruz2007 — Visual Studio Code</text>
+<rect x="0" y="408" width="860" height="106" fill="#181818"/>
+<path d="M0 504V408H860V504A10 10 0 0 1 850 514H10A10 10 0 0 1 0 504Z" fill="#181818"/>
+<line x1="0" y1="408" x2="860" y2="408" stroke="#2b2b2b"/>
+<text class="ui" x="24" y="428" fill="#e6e6e6">TERMINAL</text><line x1="24" y1="433" x2="82" y2="433" stroke="#3794ff"/>
+<text class="ln" x="48" y="52" text-anchor="end">1</text>
+<text class="code" x="64" y="52" xml:space="preserve"><tspan fill="#6a9955">// Bem-vindo ao meu perfil!</tspan></text>
+<g transform="translate(64 36)"><g id="g0"><rect x="0" y="0" width="860" height="22" fill="#1e1e1e"/><g id="k0"><rect class="cur" x="0" y="2" width="2" height="18"/></g></g></g>
+<text class="ln" x="48" y="74" text-anchor="end">2</text>
+<text class="ln" x="48" y="96" text-anchor="end">3</text>
+<text class="code" x="64" y="96" xml:space="preserve"><tspan fill="#569cd6">const </tspan><tspan fill="#4fc1ff">jhonathan</tspan><tspan fill="#d4d4d4"> = {</tspan></text>
+<g transform="translate(64 80)"><g id="g2"><rect x="0" y="0" width="860" height="22" fill="#1e1e1e"/><g id="k2"><rect class="cur" x="0" y="2" width="2" height="18"/></g></g></g>
+<text class="ln" x="48" y="118" text-anchor="end">4</text>
+<text class="code" x="64" y="118" xml:space="preserve"><tspan fill="#d4d4d4">  </tspan><tspan fill="#9cdcfe">nome</tspan><tspan fill="#d4d4d4">: </tspan><tspan fill="#ce9178">&quot;Jhonathan Cavalcante&quot;</tspan><tspan fill="#d4d4d4">,</tspan></text>
+<g transform="translate(64 102)"><g id="g3"><rect x="0" y="0" width="860" height="22" fill="#1e1e1e"/><g id="k3"><rect class="cur" x="0" y="2" width="2" height="18"/></g></g></g>
+<text class="ln" x="48" y="140" text-anchor="end">5</text>
+<text class="code" x="64" y="140" xml:space="preserve"><tspan fill="#d4d4d4">  </tspan><tspan fill="#9cdcfe">cargo</tspan><tspan fill="#d4d4d4">: </tspan><tspan fill="#ce9178">&quot;Desenvolvedor Web Full Stack&quot;</tspan><tspan fill="#d4d4d4">,</tspan></text>
+<g transform="translate(64 124)"><g id="g4"><rect x="0" y="0" width="860" height="22" fill="#1e1e1e"/><g id="k4"><rect class="cur" x="0" y="2" width="2" height="18"/></g></g></g>
+<text class="ln" x="48" y="162" text-anchor="end">6</text>
+<text class="code" x="64" y="162" xml:space="preserve"><tspan fill="#d4d4d4">  </tspan><tspan fill="#9cdcfe">stack</tspan><tspan fill="#d4d4d4">: {</tspan></text>
+<g transform="translate(64 146)"><g id="g5"><rect x="0" y="0" width="860" height="22" fill="#1e1e1e"/><g id="k5"><rect class="cur" x="0" y="2" width="2" height="18"/></g></g></g>
+<text class="ln" x="48" y="184" text-anchor="end">7</text>
+<text class="code" x="64" y="184" xml:space="preserve"><tspan fill="#d4d4d4">    </tspan><tspan fill="#9cdcfe">frontend</tspan><tspan fill="#d4d4d4">: [</tspan><tspan fill="#ce9178">&quot;React&quot;</tspan><tspan fill="#d4d4d4">, </tspan><tspan fill="#ce9178">&quot;Next.js&quot;</tspan><tspan fill="#d4d4d4">, </tspan><tspan fill="#ce9178">&quot;TypeScript&quot;</tspan><tspan fill="#d4d4d4">],</tspan></text>
+<g transform="translate(64 168)"><g id="g6"><rect x="0" y="0" width="860" height="22" fill="#1e1e1e"/><g id="k6"><rect class="cur" x="0" y="2" width="2" height="18"/></g></g></g>
+<text class="ln" x="48" y="206" text-anchor="end">8</text>
+<text class="code" x="64" y="206" xml:space="preserve"><tspan fill="#d4d4d4">    </tspan><tspan fill="#9cdcfe">backend</tspan><tspan fill="#d4d4d4">: [</tspan><tspan fill="#ce9178">&quot;Node.js&quot;</tspan><tspan fill="#d4d4d4">, </tspan><tspan fill="#ce9178">&quot;Java&quot;</tspan><tspan fill="#d4d4d4">, </tspan><tspan fill="#ce9178">&quot;PHP&quot;</tspan><tspan fill="#d4d4d4">, </tspan><tspan fill="#ce9178">&quot;Prisma&quot;</tspan><tspan fill="#d4d4d4">],</tspan></text>
+<g transform="translate(64 190)"><g id="g7"><rect x="0" y="0" width="860" height="22" fill="#1e1e1e"/><g id="k7"><rect class="cur" x="0" y="2" width="2" height="18"/></g></g></g>
+<text class="ln" x="48" y="228" text-anchor="end">9</text>
+<text class="code" x="64" y="228" xml:space="preserve"><tspan fill="#d4d4d4">  },</tspan></text>
+<g transform="translate(64 212)"><g id="g8"><rect x="0" y="0" width="860" height="22" fill="#1e1e1e"/><g id="k8"><rect class="cur" x="0" y="2" width="2" height="18"/></g></g></g>
+<text class="ln" x="48" y="250" text-anchor="end">10</text>
+<text class="code" x="64" y="250" xml:space="preserve"><tspan fill="#d4d4d4">  </tspan><tspan fill="#9cdcfe">projetoAtual</tspan><tspan fill="#d4d4d4">: </tspan><tspan fill="#ce9178">&quot;JK Fashion Kids&quot;</tspan><tspan fill="#d4d4d4">,</tspan></text>
+<g transform="translate(64 234)"><g id="g9"><rect x="0" y="0" width="860" height="22" fill="#1e1e1e"/><g id="k9"><rect class="cur" x="0" y="2" width="2" height="18"/></g></g></g>
+<text class="ln" x="48" y="272" text-anchor="end">11</text>
+<text class="code" x="64" y="272" xml:space="preserve"><tspan fill="#d4d4d4">  </tspan><tspan fill="#9cdcfe">cafe</tspan><tspan fill="#d4d4d4">: </tspan><tspan fill="#569cd6">Infinity</tspan><tspan fill="#d4d4d4">,</tspan></text>
+<g transform="translate(64 256)"><g id="g10"><rect x="0" y="0" width="860" height="22" fill="#1e1e1e"/><g id="k10"><rect class="cur" x="0" y="2" width="2" height="18"/></g></g></g>
+<text class="ln" x="48" y="294" text-anchor="end">12</text>
+<text class="code" x="64" y="294" xml:space="preserve"><tspan fill="#d4d4d4">  </tspan><tspan fill="#9cdcfe">codando</tspan><tspan fill="#d4d4d4">: </tspan><tspan fill="#569cd6">true</tspan><tspan fill="#d4d4d4">,</tspan></text>
+<g transform="translate(64 278)"><g id="g11"><rect x="0" y="0" width="860" height="22" fill="#1e1e1e"/><g id="k11"><rect class="cur" x="0" y="2" width="2" height="18"/></g></g></g>
+<text class="ln" x="48" y="316" text-anchor="end">13</text>
+<text class="code" x="64" y="316" xml:space="preserve"><tspan fill="#d4d4d4">};</tspan></text>
+<g transform="translate(64 300)"><g id="g12"><rect x="0" y="0" width="860" height="22" fill="#1e1e1e"/><g id="k12"><rect class="cur" x="0" y="2" width="2" height="18"/></g></g></g>
+<text class="ln" x="48" y="338" text-anchor="end">14</text>
+<text class="ln" x="48" y="360" text-anchor="end">15</text>
+<text class="code" x="64" y="360" xml:space="preserve"><tspan fill="#c586c0">export default </tspan><tspan fill="#4fc1ff">jhonathan</tspan><tspan fill="#d4d4d4">;</tspan></text>
+<g transform="translate(64 344)"><g id="g14"><rect x="0" y="0" width="860" height="22" fill="#1e1e1e"/><g id="k14"><rect class="cur" x="0" y="2" width="2" height="18"/></g></g></g>
+<text class="code" x="24" y="460" xml:space="preserve"><tspan fill="#4ec9b0">➜ </tspan><tspan fill="#4ec9b0">~/jhonathan </tspan><tspan fill="#d4d4d4">npm run dev</tspan></text>
+<g transform="translate(24 444)"><g id="g15"><rect x="0" y="0" width="860" height="22" fill="#181818"/><g id="k15"><rect class="cur" x="0" y="2" width="2" height="18"/></g></g></g>
+<text class="code" x="24" y="482" xml:space="preserve"><tspan fill="#4ec9b0">✓ </tspan><tspan fill="#d4d4d4">Ready! Jhonathan está online e pronto para codar 🚀</tspan></text>
+<g transform="translate(24 466)"><g id="g16"><rect x="0" y="0" width="860" height="22" fill="#181818"/><g id="k16"><rect class="cur" x="0" y="2" width="2" height="18"/></g></g></g>
+</svg>

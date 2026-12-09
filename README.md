@@ -38,25 +38,5 @@ Sou desenvolvedor web e gosto de transformar ideias em projetos reais, do front-
 </div>
 
 <div align="center">
-
-### 💻 `jhonathan.ts`
-
+  <img src="./assets/dev-coding.svg" alt="Editor de código digitando o arquivo jhonathan.ts" width="100%">
 </div>
-
-```typescript
-const jhonathan = {
-  nome: "Jhonathan Cavalcante",
-  cargo: "Desenvolvedor Web Full Stack",
-  stack: {
-    frontend: ["HTML", "CSS", "TypeScript", "React", "Next.js"],
-    backend: ["Node.js", "Java", "PHP", "Prisma"],
-    ferramentas: ["Git", "GitHub", "Vercel"],
-  },
-  projetoAtual: "JK Fashion Kids 🛍️",
-  aprendendo: ["Performance", "Boas práticas", "Arquitetura de software"],
-  contato: { discord: "Jhowdin", instagram: "@jhooww_07" },
-  disponivelParaFreela: true,
-};
-
-export default jhonathan;
-```
