@@ -47,18 +47,45 @@ def fetch(user):
 
 
 def build_path(grid):
-    """Entra pela esquerda em linha reta, faz zigue-zague a partir das
-    primeiras contribuições e sai pela direita."""
+    """Mesmo estilo da cobrinha clássica: anda pela borda e vai até o quadradinho
+    mais próximo, comendo primeiro os verdes mais claros e depois os mais escuros.
+    Desvia do próprio corpo, que cresce 1 gomo a cada quadradinho comido."""
+    from collections import deque
     cols = len(grid)
-    active = [c for c in range(cols) if any(grid[c])]
-    start = max(active[0] - 1, 0) if active else 0
-    path = [(-k, 0) for k in range(MAX_LEN + 1, 0, -1)]
-    path += [(c, 0) for c in range(start)]
-    for c in range(start, cols):
-        rows = range(7) if (c - start) % 2 == 0 else range(6, -1, -1)
-        path += [(c, r) for r in rows]
-    last_row = path[-1][1]
-    path += [(cols + k, last_row) for k in range(MAX_LEN + PAUSE)]
+    inside = lambda c, r: -1 <= c <= cols and -1 <= r <= 7
+    food = {(c, r): grid[c][r] for c in range(cols) for r in range(7) if grid[c][r]}
+    path = [(-k, -1) for k in range(MAX_LEN + 1, 0, -1)] + [(-1, -1)]
+    length = BASE_LEN
+
+    def route(goal_fn, avoid_body=True):
+        head = path[-1]
+        body = set(path[-length:-1]) if avoid_body else set()
+        prev, q = {head: None}, deque([head])
+        while q:
+            cur = q.popleft()
+            if goal_fn(cur):
+                steps = []
+                while cur != head:
+                    steps.append(cur); cur = prev[cur]
+                return steps[::-1]
+            for dc, dr in ((1, 0), (0, 1), (-1, 0), (0, -1)):
+                nxt = (cur[0] + dc, cur[1] + dr)
+                if inside(*nxt) and nxt not in prev and nxt not in body:
+                    prev[nxt] = cur; q.append(nxt)
+        return None
+
+    while food:
+        level = min(food.values())
+        is_goal = lambda p: food.get(p) == level
+        steps = route(is_goal) or route(is_goal, avoid_body=False)
+        for cell in steps:
+            path.append(cell)
+            if cell in food:
+                del food[cell]
+                length = min(length + 1, MAX_LEN)
+    exit_cell = (cols, -1)
+    path += route(lambda p: p == exit_cell, False) or []
+    path += [(cols + k, -1) for k in range(1, MAX_LEN + PAUSE)]
     return path
 
 
@@ -69,14 +96,14 @@ def render(grid, theme):
     n = len(path)
     total = n * STEP
     pct = lambda step: f"{step / n * 100:.3f}%"
-    w, h = cols * PITCH + GAP, 7 * PITCH + GAP
+    w, h = (cols + 2) * PITCH + GAP, 9 * PITCH + GAP
 
     css, cells, snake = [], [], []
-    eaten = 0
+    seen = set()
     grow_at = []          # passo em que cada gomo extra aparece
     for step, (c, r) in enumerate(path):
-        if 0 <= c < cols and grid[c][r]:
-            eaten += 1
+        if 0 <= c < cols and 0 <= r < 7 and grid[c][r] and (c, r) not in seen:
+            seen.add((c, r))
             if BASE_LEN + len(grow_at) < MAX_LEN:
                 grow_at.append(step)
             idx = f"{c}_{r}"
@@ -89,16 +116,16 @@ def render(grid, theme):
             lvl = grid[c][r]
             if lvl is None:
                 continue
-            x, y = GAP + c * PITCH, GAP + r * PITCH
+            x, y = GAP + (c + 1) * PITCH, GAP + (r + 1) * PITCH
             cells.append(f'<rect x="{x}" y="{y}" width="{CELL}" height="{CELL}" rx="2" fill="{t["levels"][0]}"/>')
             if lvl:
                 cells.append(f'<rect class="e{c}_{r}" x="{x}" y="{y}" width="{CELL}" height="{CELL}" '
                              f'rx="2" fill="{t["levels"][lvl]}"/>')
 
-    frames = "".join(f"{pct(i)}{{transform:translate({GAP + c * PITCH}px,{GAP + r * PITCH}px)}}"
+    frames = "".join(f"{pct(i)}{{transform:translate({GAP + (c + 1) * PITCH}px,{GAP + (r + 1) * PITCH}px)}}"
                      for i, (c, r) in enumerate(path))
-    css.append(f"@keyframes mv{{{frames}100%{{transform:translate({GAP + path[-1][0] * PITCH}px,"
-               f"{GAP + path[-1][1] * PITCH}px)}}}}")
+    css.append(f"@keyframes mv{{{frames}100%{{transform:translate({GAP + (path[-1][0] + 1) * PITCH}px,"
+               f"{GAP + (path[-1][1] + 1) * PITCH}px)}}}}")
 
     length = BASE_LEN + len(grow_at)
     (r1, g1, b1), (r2, g2, b2) = [tuple(int(col[i:i + 2], 16) for i in (1, 3, 5)) for col in t["body"]]
