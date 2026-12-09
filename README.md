@@ -10,7 +10,7 @@
 Sou desenvolvedor web e gosto de transformar ideias em projetos reais, do front-end ao back-end. Trabalho principalmente com **TypeScript, React e Next.js** e coloco meus projetos no ar com a Vercel. Estou sempre estudando para melhorar a performance, a organização do código e a experiência de quem usa o que eu construo. 🚀
 
 ## Projetos Destacados
-- [JK Fashion Kids](https://github.com/jhonathancruz2007/jkfashionkids) — [🌐 ver online](https://jkfashionkids.vercel.app): Site de moda infantil feito com Next.js e TypeScript, com banco de dados integrado, componentes reutilizáveis e deploy na Vercel.
+- [JK Fashion Kids](https://github.com/jhonathancruz2007/jkfashionkids) — [🌐 ver online](https://jkfashionkids.com.br): Site de moda infantil feito com Next.js e TypeScript, com banco de dados integrado, componentes reutilizáveis e deploy na Vercel.
 
 ## Habilidades
 - Desenvolvimento web full stack
