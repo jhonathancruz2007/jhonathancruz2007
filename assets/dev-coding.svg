@@ -72,7 +72,7 @@
 <circle cx="20" cy="17" r="6" fill="#ff5f57"/><circle cx="40" cy="17" r="6" fill="#febc2e"/><circle cx="60" cy="17" r="6" fill="#28c840"/>
 <rect x="84" y="6" width="130" height="28" rx="4" fill="#1e1e1e"/>
 <text class="ui" x="100" y="24" fill="#3178c6" font-weight="bold">TS</text><text class="ui" x="122" y="24" fill="#e6e6e6">jhoww.ts</text>
-<text class="ui" x="430.0" y="22" fill="#8b8b8b" text-anchor="middle">jhonathancruz2007 — Visual Studio Code</text>
+<text class="ui" x="430.0" y="22" fill="#8b8b8b" text-anchor="middle">jhoww — Visual Studio Code</text>
 <rect x="0" y="408" width="860" height="106" fill="#181818"/>
 <path d="M0 504V408H860V504A10 10 0 0 1 850 514H10A10 10 0 0 1 0 504Z" fill="#181818"/>
 <line x1="0" y1="408" x2="860" y2="408" stroke="#2b2b2b"/>
