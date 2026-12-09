@@ -40,5 +40,5 @@ Sou desenvolvedor web e gosto de transformar ideias em projetos reais, do front-
 </div>
 
 <div align="center">
-  <img src="./assets/dev-coding.svg" alt="Editor de código digitando o arquivo jhonathan.ts" width="100%">
+  <img src="./assets/dev-coding.svg" alt="Editor de código digitando o arquivo jhoww.ts" width="100%">
 </div>

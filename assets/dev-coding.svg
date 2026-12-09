@@ -1,77 +1,77 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="860" height="514" viewBox="0 0 860 514" role="img" aria-label="Editor de código digitando jhonathan.ts">
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="514" viewBox="0 0 860 514" role="img" aria-label="Editor de código digitando jhoww.ts">
 <style>
 .code,.ln{font-family:Consolas,'SF Mono',Menlo,'DejaVu Sans Mono','Courier New',monospace;font-size:14px}
 .ln{fill:#6e7681}
 .ui{font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:12px}
 .cur{fill:#aeafad;animation:blink 1s steps(1) infinite}
 @keyframes blink{50%{opacity:0}}
-@keyframes m0{0%,3.243%{transform:translateX(0);animation-timing-function:steps(27,end)}7.622%,99.9%{transform:translateX(268.1px)}100%{transform:translateX(0)}}
-#g0{animation:m0 18.50s infinite}
-@keyframes c0{0%,3.238%{opacity:0}3.243%,8.270%{opacity:1}8.271%,100%{opacity:0}}
-#k0{animation:c0 18.50s infinite}
-@keyframes m2{0%,9.081%{transform:translateX(0);animation-timing-function:steps(19,end)}12.162%,99.9%{transform:translateX(200.5px)}100%{transform:translateX(0)}}
-#g2{animation:m2 18.50s infinite}
-@keyframes c2{0%,9.076%{opacity:0}9.081%,12.811%{opacity:1}12.812%,100%{opacity:0}}
-#k2{animation:c2 18.50s infinite}
-@keyframes m3{0%,12.811%{transform:translateX(0);animation-timing-function:steps(16,end)}15.405%,99.9%{transform:translateX(175.2px)}100%{transform:translateX(0)}}
-#g3{animation:m3 18.50s infinite}
-@keyframes c3{0%,12.805%{opacity:0}12.811%,16.054%{opacity:1}16.055%,100%{opacity:0}}
-#k3{animation:c3 18.50s infinite}
-@keyframes m4{0%,16.054%{transform:translateX(0);animation-timing-function:steps(40,end)}22.541%,99.9%{transform:translateX(378.0px)}100%{transform:translateX(0)}}
-#g4{animation:m4 18.50s infinite}
-@keyframes c4{0%,16.049%{opacity:0}16.054%,23.189%{opacity:1}23.190%,100%{opacity:0}}
-#k4{animation:c4 18.50s infinite}
-@keyframes m5{0%,23.189%{transform:translateX(0);animation-timing-function:steps(10,end)}24.811%,99.9%{transform:translateX(124.5px)}100%{transform:translateX(0)}}
-#g5{animation:m5 18.50s infinite}
-@keyframes c5{0%,23.184%{opacity:0}23.189%,25.459%{opacity:1}25.460%,100%{opacity:0}}
-#k5{animation:c5 18.50s infinite}
-@keyframes m6{0%,25.459%{transform:translateX(0);animation-timing-function:steps(49,end)}33.405%,99.9%{transform:translateX(454.0px)}100%{transform:translateX(0)}}
-#g6{animation:m6 18.50s infinite}
-@keyframes c6{0%,25.454%{opacity:0}25.459%,34.054%{opacity:1}34.055%,100%{opacity:0}}
-#k6{animation:c6 18.50s infinite}
-@keyframes m7{0%,34.054%{transform:translateX(0);animation-timing-function:steps(50,end)}42.162%,99.9%{transform:translateX(462.5px)}100%{transform:translateX(0)}}
-#g7{animation:m7 18.50s infinite}
-@keyframes c7{0%,34.049%{opacity:0}34.054%,42.811%{opacity:1}42.812%,100%{opacity:0}}
-#k7{animation:c7 18.50s infinite}
-@keyframes m8{0%,42.811%{transform:translateX(0);animation-timing-function:steps(4,end)}43.459%,99.9%{transform:translateX(73.8px)}100%{transform:translateX(0)}}
-#g8{animation:m8 18.50s infinite}
-@keyframes c8{0%,42.805%{opacity:0}42.811%,44.108%{opacity:1}44.109%,100%{opacity:0}}
-#k8{animation:c8 18.50s infinite}
-@keyframes m9{0%,44.108%{transform:translateX(0);animation-timing-function:steps(34,end)}49.622%,99.9%{transform:translateX(327.3px)}100%{transform:translateX(0)}}
-#g9{animation:m9 18.50s infinite}
-@keyframes c9{0%,44.103%{opacity:0}44.108%,50.270%{opacity:1}50.271%,100%{opacity:0}}
-#k9{animation:c9 18.50s infinite}
-@keyframes m10{0%,50.270%{transform:translateX(0);animation-timing-function:steps(17,end)}53.027%,99.9%{transform:translateX(183.6px)}100%{transform:translateX(0)}}
-#g10{animation:m10 18.50s infinite}
-@keyframes c10{0%,50.265%{opacity:0}50.270%,53.676%{opacity:1}53.677%,100%{opacity:0}}
-#k10{animation:c10 18.50s infinite}
-@keyframes m11{0%,53.676%{transform:translateX(0);animation-timing-function:steps(16,end)}56.270%,99.9%{transform:translateX(175.2px)}100%{transform:translateX(0)}}
-#g11{animation:m11 18.50s infinite}
-@keyframes c11{0%,53.670%{opacity:0}53.676%,56.919%{opacity:1}56.920%,100%{opacity:0}}
-#k11{animation:c11 18.50s infinite}
-@keyframes m12{0%,56.919%{transform:translateX(0);animation-timing-function:steps(2,end)}57.243%,99.9%{transform:translateX(56.9px)}100%{transform:translateX(0)}}
-#g12{animation:m12 18.50s infinite}
-@keyframes c12{0%,56.914%{opacity:0}56.919%,57.892%{opacity:1}57.893%,100%{opacity:0}}
-#k12{animation:c12 18.50s infinite}
-@keyframes m14{0%,58.703%{transform:translateX(0);animation-timing-function:steps(25,end)}62.757%,99.9%{transform:translateX(251.2px)}100%{transform:translateX(0)}}
-#g14{animation:m14 18.50s infinite}
-@keyframes c14{0%,58.697%{opacity:0}58.703%,63.405%{opacity:1}63.406%,100%{opacity:0}}
-#k14{animation:c14 18.50s infinite}
-@keyframes m15{0%,63.405%{transform:translateX(0);animation-timing-function:steps(25,end)}67.459%,99.9%{transform:translateX(251.2px)}100%{transform:translateX(0)}}
-#g15{animation:m15 18.50s infinite}
-@keyframes c15{0%,63.400%{opacity:0}63.405%,68.108%{opacity:1}68.109%,100%{opacity:0}}
-#k15{animation:c15 18.50s infinite}
-@keyframes m16{0%,72.432%{transform:translateX(0);animation-timing-function:steps(1,end)}72.486%,99.9%{transform:translateX(479.4px)}100%{transform:translateX(0)}}
-#g16{animation:m16 18.50s infinite}
-@keyframes c16{0%,72.427%{opacity:0}72.432%,99.500%{opacity:1}99.501%,100%{opacity:0}}
-#k16{animation:c16 18.50s infinite}
+@keyframes m0{0%,3.308%{transform:translateX(0);animation-timing-function:steps(27,end)}7.773%,99.9%{transform:translateX(268.1px)}100%{transform:translateX(0)}}
+#g0{animation:m0 18.14s infinite}
+@keyframes c0{0%,3.302%{opacity:0}3.308%,8.434%{opacity:1}8.435%,100%{opacity:0}}
+#k0{animation:c0 18.14s infinite}
+@keyframes m2{0%,9.261%{transform:translateX(0);animation-timing-function:steps(15,end)}11.742%,99.9%{transform:translateX(166.8px)}100%{transform:translateX(0)}}
+#g2{animation:m2 18.14s infinite}
+@keyframes c2{0%,9.256%{opacity:0}9.261%,12.404%{opacity:1}12.405%,100%{opacity:0}}
+#k2{animation:c2 18.14s infinite}
+@keyframes m3{0%,12.404%{transform:translateX(0);animation-timing-function:steps(16,end)}15.050%,99.9%{transform:translateX(175.2px)}100%{transform:translateX(0)}}
+#g3{animation:m3 18.14s infinite}
+@keyframes c3{0%,12.398%{opacity:0}12.404%,15.711%{opacity:1}15.712%,100%{opacity:0}}
+#k3{animation:c3 18.14s infinite}
+@keyframes m4{0%,15.711%{transform:translateX(0);animation-timing-function:steps(40,end)}22.326%,99.9%{transform:translateX(378.0px)}100%{transform:translateX(0)}}
+#g4{animation:m4 18.14s infinite}
+@keyframes c4{0%,15.706%{opacity:0}15.711%,22.988%{opacity:1}22.989%,100%{opacity:0}}
+#k4{animation:c4 18.14s infinite}
+@keyframes m5{0%,22.988%{transform:translateX(0);animation-timing-function:steps(10,end)}24.642%,99.9%{transform:translateX(124.5px)}100%{transform:translateX(0)}}
+#g5{animation:m5 18.14s infinite}
+@keyframes c5{0%,22.982%{opacity:0}22.988%,25.303%{opacity:1}25.304%,100%{opacity:0}}
+#k5{animation:c5 18.14s infinite}
+@keyframes m6{0%,25.303%{transform:translateX(0);animation-timing-function:steps(49,end)}33.407%,99.9%{transform:translateX(454.0px)}100%{transform:translateX(0)}}
+#g6{animation:m6 18.14s infinite}
+@keyframes c6{0%,25.298%{opacity:0}25.303%,34.068%{opacity:1}34.069%,100%{opacity:0}}
+#k6{animation:c6 18.14s infinite}
+@keyframes m7{0%,34.068%{transform:translateX(0);animation-timing-function:steps(50,end)}42.337%,99.9%{transform:translateX(462.5px)}100%{transform:translateX(0)}}
+#g7{animation:m7 18.14s infinite}
+@keyframes c7{0%,34.063%{opacity:0}34.068%,42.999%{opacity:1}43.000%,100%{opacity:0}}
+#k7{animation:c7 18.14s infinite}
+@keyframes m8{0%,42.999%{transform:translateX(0);animation-timing-function:steps(4,end)}43.660%,99.9%{transform:translateX(73.8px)}100%{transform:translateX(0)}}
+#g8{animation:m8 18.14s infinite}
+@keyframes c8{0%,42.993%{opacity:0}42.999%,44.322%{opacity:1}44.323%,100%{opacity:0}}
+#k8{animation:c8 18.14s infinite}
+@keyframes m9{0%,44.322%{transform:translateX(0);animation-timing-function:steps(34,end)}49.945%,99.9%{transform:translateX(327.3px)}100%{transform:translateX(0)}}
+#g9{animation:m9 18.14s infinite}
+@keyframes c9{0%,44.316%{opacity:0}44.322%,50.606%{opacity:1}50.607%,100%{opacity:0}}
+#k9{animation:c9 18.14s infinite}
+@keyframes m10{0%,50.606%{transform:translateX(0);animation-timing-function:steps(17,end)}53.418%,99.9%{transform:translateX(183.6px)}100%{transform:translateX(0)}}
+#g10{animation:m10 18.14s infinite}
+@keyframes c10{0%,50.601%{opacity:0}50.606%,54.079%{opacity:1}54.080%,100%{opacity:0}}
+#k10{animation:c10 18.14s infinite}
+@keyframes m11{0%,54.079%{transform:translateX(0);animation-timing-function:steps(16,end)}56.725%,99.9%{transform:translateX(175.2px)}100%{transform:translateX(0)}}
+#g11{animation:m11 18.14s infinite}
+@keyframes c11{0%,54.074%{opacity:0}54.079%,57.387%{opacity:1}57.388%,100%{opacity:0}}
+#k11{animation:c11 18.14s infinite}
+@keyframes m12{0%,57.387%{transform:translateX(0);animation-timing-function:steps(2,end)}57.718%,99.9%{transform:translateX(56.9px)}100%{transform:translateX(0)}}
+#g12{animation:m12 18.14s infinite}
+@keyframes c12{0%,57.381%{opacity:0}57.387%,58.379%{opacity:1}58.380%,100%{opacity:0}}
+#k12{animation:c12 18.14s infinite}
+@keyframes m14{0%,59.206%{transform:translateX(0);animation-timing-function:steps(21,end)}62.679%,99.9%{transform:translateX(217.4px)}100%{transform:translateX(0)}}
+#g14{animation:m14 18.14s infinite}
+@keyframes c14{0%,59.201%{opacity:0}59.206%,63.341%{opacity:1}63.342%,100%{opacity:0}}
+#k14{animation:c14 18.14s infinite}
+@keyframes m15{0%,63.341%{transform:translateX(0);animation-timing-function:steps(21,end)}66.814%,99.9%{transform:translateX(217.4px)}100%{transform:translateX(0)}}
+#g15{animation:m15 18.14s infinite}
+@keyframes c15{0%,63.335%{opacity:0}63.341%,67.475%{opacity:1}67.476%,100%{opacity:0}}
+#k15{animation:c15 18.14s infinite}
+@keyframes m16{0%,71.885%{transform:translateX(0);animation-timing-function:steps(1,end)}71.940%,99.9%{transform:translateX(445.6px)}100%{transform:translateX(0)}}
+#g16{animation:m16 18.14s infinite}
+@keyframes c16{0%,71.880%{opacity:0}71.885%,99.500%{opacity:1}99.501%,100%{opacity:0}}
+#k16{animation:c16 18.14s infinite}
 @media (prefers-reduced-motion:reduce){[id^=g]{display:none}}
 </style>
 <rect width="860" height="514" rx="10" fill="#1e1e1e"/>
 <path d="M10 0H850A10 10 0 0 1 860 10V34H0V10A10 10 0 0 1 10 0Z" fill="#2d2d2d"/>
 <circle cx="20" cy="17" r="6" fill="#ff5f57"/><circle cx="40" cy="17" r="6" fill="#febc2e"/><circle cx="60" cy="17" r="6" fill="#28c840"/>
 <rect x="84" y="6" width="130" height="28" rx="4" fill="#1e1e1e"/>
-<text class="ui" x="100" y="24" fill="#3178c6" font-weight="bold">TS</text><text class="ui" x="122" y="24" fill="#e6e6e6">jhonathan.ts</text>
+<text class="ui" x="100" y="24" fill="#3178c6" font-weight="bold">TS</text><text class="ui" x="122" y="24" fill="#e6e6e6">jhoww.ts</text>
 <text class="ui" x="430.0" y="22" fill="#8b8b8b" text-anchor="middle">jhonathancruz2007 — Visual Studio Code</text>
 <rect x="0" y="408" width="860" height="106" fill="#181818"/>
 <path d="M0 504V408H860V504A10 10 0 0 1 850 514H10A10 10 0 0 1 0 504Z" fill="#181818"/>
@@ -82,7 +82,7 @@
 <g transform="translate(64 36)"><g id="g0"><rect x="0" y="0" width="860" height="22" fill="#1e1e1e"/><g id="k0"><rect class="cur" x="0" y="2" width="2" height="18"/></g></g></g>
 <text class="ln" x="48" y="74" text-anchor="end">2</text>
 <text class="ln" x="48" y="96" text-anchor="end">3</text>
-<text class="code" x="64" y="96" xml:space="preserve"><tspan fill="#569cd6">const </tspan><tspan fill="#4fc1ff">jhonathan</tspan><tspan fill="#d4d4d4"> = {</tspan></text>
+<text class="code" x="64" y="96" xml:space="preserve"><tspan fill="#569cd6">const </tspan><tspan fill="#4fc1ff">jhoww</tspan><tspan fill="#d4d4d4"> = {</tspan></text>
 <g transform="translate(64 80)"><g id="g2"><rect x="0" y="0" width="860" height="22" fill="#1e1e1e"/><g id="k2"><rect class="cur" x="0" y="2" width="2" height="18"/></g></g></g>
 <text class="ln" x="48" y="118" text-anchor="end">4</text>
 <text class="code" x="64" y="118" xml:space="preserve"><tspan fill="#d4d4d4">  </tspan><tspan fill="#9cdcfe">nome</tspan><tspan fill="#d4d4d4">: </tspan><tspan fill="#ce9178">&quot;Jhoww&quot;</tspan><tspan fill="#d4d4d4">,</tspan></text>
@@ -116,10 +116,10 @@
 <g transform="translate(64 300)"><g id="g12"><rect x="0" y="0" width="860" height="22" fill="#1e1e1e"/><g id="k12"><rect class="cur" x="0" y="2" width="2" height="18"/></g></g></g>
 <text class="ln" x="48" y="338" text-anchor="end">14</text>
 <text class="ln" x="48" y="360" text-anchor="end">15</text>
-<text class="code" x="64" y="360" xml:space="preserve"><tspan fill="#c586c0">export default </tspan><tspan fill="#4fc1ff">jhonathan</tspan><tspan fill="#d4d4d4">;</tspan></text>
+<text class="code" x="64" y="360" xml:space="preserve"><tspan fill="#c586c0">export default </tspan><tspan fill="#4fc1ff">jhoww</tspan><tspan fill="#d4d4d4">;</tspan></text>
 <g transform="translate(64 344)"><g id="g14"><rect x="0" y="0" width="860" height="22" fill="#1e1e1e"/><g id="k14"><rect class="cur" x="0" y="2" width="2" height="18"/></g></g></g>
-<text class="code" x="24" y="460" xml:space="preserve"><tspan fill="#4ec9b0">➜ </tspan><tspan fill="#4ec9b0">~/jhonathan </tspan><tspan fill="#d4d4d4">npm run dev</tspan></text>
+<text class="code" x="24" y="460" xml:space="preserve"><tspan fill="#4ec9b0">➜ </tspan><tspan fill="#4ec9b0">~/jhoww </tspan><tspan fill="#d4d4d4">npm run dev</tspan></text>
 <g transform="translate(24 444)"><g id="g15"><rect x="0" y="0" width="860" height="22" fill="#181818"/><g id="k15"><rect class="cur" x="0" y="2" width="2" height="18"/></g></g></g>
-<text class="code" x="24" y="482" xml:space="preserve"><tspan fill="#4ec9b0">✓ </tspan><tspan fill="#d4d4d4">Ready! Jhonathan está online e pronto para codar 🚀</tspan></text>
+<text class="code" x="24" y="482" xml:space="preserve"><tspan fill="#4ec9b0">✓ </tspan><tspan fill="#d4d4d4">Ready! Jhoww está online e pronto para codar 🚀</tspan></text>
 <g transform="translate(24 466)"><g id="g16"><rect x="0" y="0" width="860" height="22" fill="#181818"/><g id="k16"><rect class="cur" x="0" y="2" width="2" height="18"/></g></g></g>
 </svg>
