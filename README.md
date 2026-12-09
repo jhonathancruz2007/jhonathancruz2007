@@ -12,7 +12,7 @@ Sou desenvolvedor web e gosto de transformar ideias em projetos reais, do front-
 ## Projetos Destacados
 - [JK Fashion Kids](https://jkfashionkids.com.br) 🌐: Site de moda infantil feito com Next.js e TypeScript, com banco de dados integrado e componentes reutilizáveis.
 
-- **Radar**: Projeto desenvolvido sob demanda para a Radar.
+- [Radar](https://radarleia.com.br/) 🌐: Projeto desenvolvido sob demanda para a Radar.
 
 ## Habilidades
 - Desenvolvimento web full stack
