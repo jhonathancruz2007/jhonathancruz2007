@@ -5,66 +5,66 @@
 .ui{font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:12px}
 .cur{fill:#aeafad;animation:blink 1s steps(1) infinite}
 @keyframes blink{50%{opacity:0}}
-@keyframes m0{0%,3.308%{transform:translateX(0);animation-timing-function:steps(27,end)}7.773%,99.9%{transform:translateX(268.1px)}100%{transform:translateX(0)}}
-#g0{animation:m0 18.14s infinite}
-@keyframes c0{0%,3.302%{opacity:0}3.308%,8.434%{opacity:1}8.435%,100%{opacity:0}}
-#k0{animation:c0 18.14s infinite}
-@keyframes m2{0%,9.261%{transform:translateX(0);animation-timing-function:steps(15,end)}11.742%,99.9%{transform:translateX(166.8px)}100%{transform:translateX(0)}}
-#g2{animation:m2 18.14s infinite}
-@keyframes c2{0%,9.256%{opacity:0}9.261%,12.404%{opacity:1}12.405%,100%{opacity:0}}
-#k2{animation:c2 18.14s infinite}
-@keyframes m3{0%,12.404%{transform:translateX(0);animation-timing-function:steps(16,end)}15.050%,99.9%{transform:translateX(175.2px)}100%{transform:translateX(0)}}
-#g3{animation:m3 18.14s infinite}
-@keyframes c3{0%,12.398%{opacity:0}12.404%,15.711%{opacity:1}15.712%,100%{opacity:0}}
-#k3{animation:c3 18.14s infinite}
-@keyframes m4{0%,15.711%{transform:translateX(0);animation-timing-function:steps(40,end)}22.326%,99.9%{transform:translateX(378.0px)}100%{transform:translateX(0)}}
-#g4{animation:m4 18.14s infinite}
-@keyframes c4{0%,15.706%{opacity:0}15.711%,22.988%{opacity:1}22.989%,100%{opacity:0}}
-#k4{animation:c4 18.14s infinite}
-@keyframes m5{0%,22.988%{transform:translateX(0);animation-timing-function:steps(10,end)}24.642%,99.9%{transform:translateX(124.5px)}100%{transform:translateX(0)}}
-#g5{animation:m5 18.14s infinite}
-@keyframes c5{0%,22.982%{opacity:0}22.988%,25.303%{opacity:1}25.304%,100%{opacity:0}}
-#k5{animation:c5 18.14s infinite}
-@keyframes m6{0%,25.303%{transform:translateX(0);animation-timing-function:steps(49,end)}33.407%,99.9%{transform:translateX(454.0px)}100%{transform:translateX(0)}}
-#g6{animation:m6 18.14s infinite}
-@keyframes c6{0%,25.298%{opacity:0}25.303%,34.068%{opacity:1}34.069%,100%{opacity:0}}
-#k6{animation:c6 18.14s infinite}
-@keyframes m7{0%,34.068%{transform:translateX(0);animation-timing-function:steps(50,end)}42.337%,99.9%{transform:translateX(462.5px)}100%{transform:translateX(0)}}
-#g7{animation:m7 18.14s infinite}
-@keyframes c7{0%,34.063%{opacity:0}34.068%,42.999%{opacity:1}43.000%,100%{opacity:0}}
-#k7{animation:c7 18.14s infinite}
-@keyframes m8{0%,42.999%{transform:translateX(0);animation-timing-function:steps(4,end)}43.660%,99.9%{transform:translateX(73.8px)}100%{transform:translateX(0)}}
-#g8{animation:m8 18.14s infinite}
-@keyframes c8{0%,42.993%{opacity:0}42.999%,44.322%{opacity:1}44.323%,100%{opacity:0}}
-#k8{animation:c8 18.14s infinite}
-@keyframes m9{0%,44.322%{transform:translateX(0);animation-timing-function:steps(34,end)}49.945%,99.9%{transform:translateX(327.3px)}100%{transform:translateX(0)}}
-#g9{animation:m9 18.14s infinite}
-@keyframes c9{0%,44.316%{opacity:0}44.322%,50.606%{opacity:1}50.607%,100%{opacity:0}}
-#k9{animation:c9 18.14s infinite}
-@keyframes m10{0%,50.606%{transform:translateX(0);animation-timing-function:steps(17,end)}53.418%,99.9%{transform:translateX(183.6px)}100%{transform:translateX(0)}}
-#g10{animation:m10 18.14s infinite}
-@keyframes c10{0%,50.601%{opacity:0}50.606%,54.079%{opacity:1}54.080%,100%{opacity:0}}
-#k10{animation:c10 18.14s infinite}
-@keyframes m11{0%,54.079%{transform:translateX(0);animation-timing-function:steps(16,end)}56.725%,99.9%{transform:translateX(175.2px)}100%{transform:translateX(0)}}
-#g11{animation:m11 18.14s infinite}
-@keyframes c11{0%,54.074%{opacity:0}54.079%,57.387%{opacity:1}57.388%,100%{opacity:0}}
-#k11{animation:c11 18.14s infinite}
-@keyframes m12{0%,57.387%{transform:translateX(0);animation-timing-function:steps(2,end)}57.718%,99.9%{transform:translateX(56.9px)}100%{transform:translateX(0)}}
-#g12{animation:m12 18.14s infinite}
-@keyframes c12{0%,57.381%{opacity:0}57.387%,58.379%{opacity:1}58.380%,100%{opacity:0}}
-#k12{animation:c12 18.14s infinite}
-@keyframes m14{0%,59.206%{transform:translateX(0);animation-timing-function:steps(21,end)}62.679%,99.9%{transform:translateX(217.4px)}100%{transform:translateX(0)}}
-#g14{animation:m14 18.14s infinite}
-@keyframes c14{0%,59.201%{opacity:0}59.206%,63.341%{opacity:1}63.342%,100%{opacity:0}}
-#k14{animation:c14 18.14s infinite}
-@keyframes m15{0%,63.341%{transform:translateX(0);animation-timing-function:steps(21,end)}66.814%,99.9%{transform:translateX(217.4px)}100%{transform:translateX(0)}}
-#g15{animation:m15 18.14s infinite}
-@keyframes c15{0%,63.335%{opacity:0}63.341%,67.475%{opacity:1}67.476%,100%{opacity:0}}
-#k15{animation:c15 18.14s infinite}
-@keyframes m16{0%,71.885%{transform:translateX(0);animation-timing-function:steps(1,end)}71.940%,99.9%{transform:translateX(445.6px)}100%{transform:translateX(0)}}
-#g16{animation:m16 18.14s infinite}
-@keyframes c16{0%,71.880%{opacity:0}71.885%,99.500%{opacity:1}99.501%,100%{opacity:0}}
-#k16{animation:c16 18.14s infinite}
+@keyframes m0{0%,3.166%{transform:translateX(0);animation-timing-function:steps(26,end)}7.282%,99.9%{transform:translateX(259.7px)}100%{transform:translateX(0)}}
+#g0{animation:m0 18.95s infinite}
+@keyframes c0{0%,3.161%{opacity:0}3.166%,7.916%{opacity:1}7.917%,100%{opacity:0}}
+#k0{animation:c0 18.95s infinite}
+@keyframes m2{0%,8.707%{transform:translateX(0);animation-timing-function:steps(15,end)}11.082%,99.9%{transform:translateX(166.8px)}100%{transform:translateX(0)}}
+#g2{animation:m2 18.95s infinite}
+@keyframes c2{0%,8.702%{opacity:0}8.707%,11.715%{opacity:1}11.716%,100%{opacity:0}}
+#k2{animation:c2 18.95s infinite}
+@keyframes m3{0%,11.715%{transform:translateX(0);animation-timing-function:steps(16,end)}14.248%,99.9%{transform:translateX(175.2px)}100%{transform:translateX(0)}}
+#g3{animation:m3 18.95s infinite}
+@keyframes c3{0%,11.710%{opacity:0}11.715%,14.881%{opacity:1}14.882%,100%{opacity:0}}
+#k3{animation:c3 18.95s infinite}
+@keyframes m4{0%,14.881%{transform:translateX(0);animation-timing-function:steps(40,end)}21.214%,99.9%{transform:translateX(378.0px)}100%{transform:translateX(0)}}
+#g4{animation:m4 18.95s infinite}
+@keyframes c4{0%,14.876%{opacity:0}14.881%,21.847%{opacity:1}21.848%,100%{opacity:0}}
+#k4{animation:c4 18.95s infinite}
+@keyframes m5{0%,21.847%{transform:translateX(0);animation-timing-function:steps(10,end)}23.430%,99.9%{transform:translateX(124.5px)}100%{transform:translateX(0)}}
+#g5{animation:m5 18.95s infinite}
+@keyframes c5{0%,21.842%{opacity:0}21.847%,24.063%{opacity:1}24.064%,100%{opacity:0}}
+#k5{animation:c5 18.95s infinite}
+@keyframes m6{0%,24.063%{transform:translateX(0);animation-timing-function:steps(49,end)}31.821%,99.9%{transform:translateX(454.0px)}100%{transform:translateX(0)}}
+#g6{animation:m6 18.95s infinite}
+@keyframes c6{0%,24.058%{opacity:0}24.063%,32.454%{opacity:1}32.455%,100%{opacity:0}}
+#k6{animation:c6 18.95s infinite}
+@keyframes m7{0%,32.454%{transform:translateX(0);animation-timing-function:steps(50,end)}40.369%,99.9%{transform:translateX(462.5px)}100%{transform:translateX(0)}}
+#g7{animation:m7 18.95s infinite}
+@keyframes c7{0%,32.449%{opacity:0}32.454%,41.003%{opacity:1}41.004%,100%{opacity:0}}
+#k7{animation:c7 18.95s infinite}
+@keyframes m8{0%,41.003%{transform:translateX(0);animation-timing-function:steps(4,end)}41.636%,99.9%{transform:translateX(73.8px)}100%{transform:translateX(0)}}
+#g8{animation:m8 18.95s infinite}
+@keyframes c8{0%,40.997%{opacity:0}41.003%,42.269%{opacity:1}42.270%,100%{opacity:0}}
+#k8{animation:c8 18.95s infinite}
+@keyframes m9{0%,42.269%{transform:translateX(0);animation-timing-function:steps(41,end)}48.760%,99.9%{transform:translateX(386.4px)}100%{transform:translateX(0)}}
+#g9{animation:m9 18.95s infinite}
+@keyframes c9{0%,42.264%{opacity:0}42.269%,49.393%{opacity:1}49.394%,100%{opacity:0}}
+#k9{animation:c9 18.95s infinite}
+@keyframes m10{0%,49.393%{transform:translateX(0);animation-timing-function:steps(34,end)}54.776%,99.9%{transform:translateX(327.3px)}100%{transform:translateX(0)}}
+#g10{animation:m10 18.95s infinite}
+@keyframes c10{0%,49.388%{opacity:0}49.393%,55.409%{opacity:1}55.410%,100%{opacity:0}}
+#k10{animation:c10 18.95s infinite}
+@keyframes m11{0%,55.409%{transform:translateX(0);animation-timing-function:steps(20,end)}58.575%,99.9%{transform:translateX(209.0px)}100%{transform:translateX(0)}}
+#g11{animation:m11 18.95s infinite}
+@keyframes c11{0%,55.404%{opacity:0}55.409%,59.208%{opacity:1}59.209%,100%{opacity:0}}
+#k11{animation:c11 18.95s infinite}
+@keyframes m12{0%,59.208%{transform:translateX(0);animation-timing-function:steps(2,end)}59.525%,99.9%{transform:translateX(56.9px)}100%{transform:translateX(0)}}
+#g12{animation:m12 18.95s infinite}
+@keyframes c12{0%,59.203%{opacity:0}59.208%,60.158%{opacity:1}60.159%,100%{opacity:0}}
+#k12{animation:c12 18.95s infinite}
+@keyframes m14{0%,60.950%{transform:translateX(0);animation-timing-function:steps(21,end)}64.274%,99.9%{transform:translateX(217.4px)}100%{transform:translateX(0)}}
+#g14{animation:m14 18.95s infinite}
+@keyframes c14{0%,60.945%{opacity:0}60.950%,64.908%{opacity:1}64.909%,100%{opacity:0}}
+#k14{animation:c14 18.95s infinite}
+@keyframes m15{0%,64.908%{transform:translateX(0);animation-timing-function:steps(21,end)}68.232%,99.9%{transform:translateX(217.4px)}100%{transform:translateX(0)}}
+#g15{animation:m15 18.95s infinite}
+@keyframes c15{0%,64.902%{opacity:0}64.908%,68.865%{opacity:1}68.866%,100%{opacity:0}}
+#k15{animation:c15 18.95s infinite}
+@keyframes m16{0%,73.087%{transform:translateX(0);animation-timing-function:steps(1,end)}73.140%,99.9%{transform:translateX(411.8px)}100%{transform:translateX(0)}}
+#g16{animation:m16 18.95s infinite}
+@keyframes c16{0%,73.082%{opacity:0}73.087%,99.500%{opacity:1}99.501%,100%{opacity:0}}
+#k16{animation:c16 18.95s infinite}
 @media (prefers-reduced-motion:reduce){[id^=g]{display:none}}
 </style>
 <rect width="860" height="514" rx="10" fill="#1e1e1e"/>
@@ -78,7 +78,7 @@
 <line x1="0" y1="408" x2="860" y2="408" stroke="#2b2b2b"/>
 <text class="ui" x="24" y="428" fill="#e6e6e6">TERMINAL</text><line x1="24" y1="433" x2="82" y2="433" stroke="#3794ff"/>
 <text class="ln" x="48" y="52" text-anchor="end">1</text>
-<text class="code" x="64" y="52" xml:space="preserve"><tspan fill="#6a9955">// Bem-vindo ao meu perfil!</tspan></text>
+<text class="code" x="64" y="52" xml:space="preserve"><tspan fill="#6a9955">// Bem-vindo ao meu perfil</tspan></text>
 <g transform="translate(64 36)"><g id="g0"><rect x="0" y="0" width="860" height="22" fill="#1e1e1e"/><g id="k0"><rect class="cur" x="0" y="2" width="2" height="18"/></g></g></g>
 <text class="ln" x="48" y="74" text-anchor="end">2</text>
 <text class="ln" x="48" y="96" text-anchor="end">3</text>
@@ -103,13 +103,13 @@
 <text class="code" x="64" y="228" xml:space="preserve"><tspan fill="#d4d4d4">  },</tspan></text>
 <g transform="translate(64 212)"><g id="g8"><rect x="0" y="0" width="860" height="22" fill="#1e1e1e"/><g id="k8"><rect class="cur" x="0" y="2" width="2" height="18"/></g></g></g>
 <text class="ln" x="48" y="250" text-anchor="end">10</text>
-<text class="code" x="64" y="250" xml:space="preserve"><tspan fill="#d4d4d4">  </tspan><tspan fill="#9cdcfe">projetoAtual</tspan><tspan fill="#d4d4d4">: </tspan><tspan fill="#ce9178">&quot;JK Fashion Kids&quot;</tspan><tspan fill="#d4d4d4">,</tspan></text>
+<text class="code" x="64" y="250" xml:space="preserve"><tspan fill="#d4d4d4">  </tspan><tspan fill="#9cdcfe">clientes</tspan><tspan fill="#d4d4d4">: [</tspan><tspan fill="#ce9178">&quot;JK Fashion Kids&quot;</tspan><tspan fill="#d4d4d4">, </tspan><tspan fill="#ce9178">&quot;Radar&quot;</tspan><tspan fill="#d4d4d4">],</tspan></text>
 <g transform="translate(64 234)"><g id="g9"><rect x="0" y="0" width="860" height="22" fill="#1e1e1e"/><g id="k9"><rect class="cur" x="0" y="2" width="2" height="18"/></g></g></g>
 <text class="ln" x="48" y="272" text-anchor="end">11</text>
-<text class="code" x="64" y="272" xml:space="preserve"><tspan fill="#d4d4d4">  </tspan><tspan fill="#9cdcfe">cafe</tspan><tspan fill="#d4d4d4">: </tspan><tspan fill="#569cd6">Infinity</tspan><tspan fill="#d4d4d4">,</tspan></text>
+<text class="code" x="64" y="272" xml:space="preserve"><tspan fill="#d4d4d4">  </tspan><tspan fill="#9cdcfe">foco</tspan><tspan fill="#d4d4d4">: </tspan><tspan fill="#ce9178">&quot;Soluções web sob medida&quot;</tspan><tspan fill="#d4d4d4">,</tspan></text>
 <g transform="translate(64 256)"><g id="g10"><rect x="0" y="0" width="860" height="22" fill="#1e1e1e"/><g id="k10"><rect class="cur" x="0" y="2" width="2" height="18"/></g></g></g>
 <text class="ln" x="48" y="294" text-anchor="end">12</text>
-<text class="code" x="64" y="294" xml:space="preserve"><tspan fill="#d4d4d4">  </tspan><tspan fill="#9cdcfe">codando</tspan><tspan fill="#d4d4d4">: </tspan><tspan fill="#569cd6">true</tspan><tspan fill="#d4d4d4">,</tspan></text>
+<text class="code" x="64" y="294" xml:space="preserve"><tspan fill="#d4d4d4">  </tspan><tspan fill="#9cdcfe">codigoLimpo</tspan><tspan fill="#d4d4d4">: </tspan><tspan fill="#569cd6">true</tspan><tspan fill="#d4d4d4">,</tspan></text>
 <g transform="translate(64 278)"><g id="g11"><rect x="0" y="0" width="860" height="22" fill="#1e1e1e"/><g id="k11"><rect class="cur" x="0" y="2" width="2" height="18"/></g></g></g>
 <text class="ln" x="48" y="316" text-anchor="end">13</text>
 <text class="code" x="64" y="316" xml:space="preserve"><tspan fill="#d4d4d4">};</tspan></text>
@@ -120,6 +120,6 @@
 <g transform="translate(64 344)"><g id="g14"><rect x="0" y="0" width="860" height="22" fill="#1e1e1e"/><g id="k14"><rect class="cur" x="0" y="2" width="2" height="18"/></g></g></g>
 <text class="code" x="24" y="460" xml:space="preserve"><tspan fill="#4ec9b0">➜ </tspan><tspan fill="#4ec9b0">~/jhoww </tspan><tspan fill="#d4d4d4">npm run dev</tspan></text>
 <g transform="translate(24 444)"><g id="g15"><rect x="0" y="0" width="860" height="22" fill="#181818"/><g id="k15"><rect class="cur" x="0" y="2" width="2" height="18"/></g></g></g>
-<text class="code" x="24" y="482" xml:space="preserve"><tspan fill="#4ec9b0">✓ </tspan><tspan fill="#d4d4d4">Ready! Jhoww está online e pronto para codar 🚀</tspan></text>
+<text class="code" x="24" y="482" xml:space="preserve"><tspan fill="#4ec9b0">✓ </tspan><tspan fill="#d4d4d4">Ready! Pronto para o seu próximo projeto 🚀</tspan></text>
 <g transform="translate(24 466)"><g id="g16"><rect x="0" y="0" width="860" height="22" fill="#181818"/><g id="k16"><rect class="cur" x="0" y="2" width="2" height="18"/></g></g></g>
 </svg>

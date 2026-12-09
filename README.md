@@ -1,44 +1,53 @@
 <div align="center">
 
-# Olá, eu sou o Jhoww! 👋
+# Olá, eu sou o Jhoww 👋
 
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/jhooww_07/)
+**Desenvolvedor Web Full Stack** · TypeScript · React · Next.js
+
+<img src="./assets/dev-coding.svg" alt="Editor de código digitando o arquivo jhoww.ts" width="100%">
+
+</div>
+
+## 👨‍💻 Sobre mim
+
+Sou desenvolvedor web full stack e crio sites e sistemas sob medida para empresas, do front-end ao back-end. Meu foco é entregar produtos rápidos, bem organizados e fáceis de usar, com código limpo e fácil de manter.
+
+- 💼 Desenvolvo projetos para clientes, da ideia até o site no ar
+- ⚡ Trabalho principalmente com **TypeScript, React e Next.js**
+- 📈 Estudo constantemente performance, boas práticas e arquitetura de software
+
+## 🚀 Projetos em destaque
+
+| Projeto | Descrição | Tecnologias |
+| --- | --- | --- |
+| [**JK Fashion Kids**](https://jkfashionkids.com.br) | Loja online de moda infantil, com banco de dados integrado e componentes reutilizáveis. | Next.js · TypeScript · Prisma |
+| [**Radar**](https://radarleia.com.br/) | Projeto desenvolvido sob demanda para o cliente Radar. | — |
+
+## 🛠️ Tecnologias
+
+**Front-end**
+
+<img alt="HTML5" src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"> <img alt="CSS3" src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"> <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"> <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white"> <img alt="React" src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"> <img alt="Next.js" src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white">
+
+**Back-end e banco de dados**
+
+<img alt="Node.js" src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white"> <img alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"> <img alt="PHP" src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white"> <img alt="Prisma" src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white">
+
+**Ferramentas e deploy**
+
+<img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"> <img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"> <img alt="Vercel" src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white">
+
+## 🤝 Competências
+
+- Desenvolvimento web full stack, do layout ao banco de dados
+- Interfaces modernas, responsivas e com foco em performance
+- Entendimento das necessidades do cliente e entrega de soluções sob medida
+- Resolução de problemas e aprendizado rápido
+- Comunicação clara, organização e trabalho em equipe
+
+## 📫 Contato
+
+Tem um projeto em mente? Vamos conversar!
+
 [![Discord](https://img.shields.io/badge/Discord-Jhowdin-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/PHjxymv6)
-[![GitHub](https://img.shields.io/badge/GitHub-jhonathancruz2007-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/jhonathancruz2007)
-
-## Sobre Mim
-Sou desenvolvedor web e gosto de transformar ideias em projetos reais, do front-end ao back-end. Trabalho principalmente com **TypeScript, React e Next.js** e desenvolvo projetos sob medida para empresas e clientes. Estou sempre estudando para melhorar a performance, a organização do código e a experiência de quem usa o que eu construo. 🚀
-
-## Projetos Destacados
-- [JK Fashion Kids](https://jkfashionkids.com.br) 🌐: Site de moda infantil feito com Next.js e TypeScript, com banco de dados integrado e componentes reutilizáveis.
-
-- [Radar](https://radarleia.com.br/) 🌐: Projeto desenvolvido sob demanda para a Radar.
-
-## Habilidades
-- Desenvolvimento web full stack
-- Criação de interfaces modernas e responsivas
-- Resolução de problemas
-- Aprendizado rápido e constante
-- Trabalho em equipe
-- Comunicação e organização
-
-## Tecnologias
-<img alt="HTML5" src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white">
-<img alt="CSS3" src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white">
-<img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
-<img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white">
-<img alt="React" src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB">
-<img alt="Next.js" src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white">
-<img alt="Node.js" src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white">
-<img alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white">
-<img alt="PHP" src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white">
-<img alt="Prisma" src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white">
-<img alt="JSON" src="https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white">
-<img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white">
-<img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
-<img alt="Vercel" src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white">
-</div>
-
-<div align="center">
-  <img src="./assets/dev-coding.svg" alt="Editor de código digitando o arquivo jhoww.ts" width="100%">
-</div>
+[![Instagram](https://img.shields.io/badge/Instagram-@jhooww__07-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/jhooww_07/)
